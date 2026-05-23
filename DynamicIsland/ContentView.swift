@@ -194,6 +194,8 @@ struct ContentView: View {
     @State private var lastHapticTime: Date = Date()
     @State private var hoverClickMonitor: Any?
     @State private var hoverClickLocalMonitor: Any?
+    @State private var outsideClickMonitor: Any?
+    @State private var outsideClickLocalMonitor: Any?
     @State private var stickyTerminalClickMonitor: Any?
     @State private var hiddenEdgeHoverPollingTask: Task<Void, Never>?
     @State private var isHoveringClosedMusicWaveformControl: Bool = false
@@ -677,6 +679,7 @@ struct ContentView: View {
                         currentView: currentViewString
                     )
                 }
+                syncOutsideClickMonitor()
                 syncStickyTerminalOutsideClickMonitor()
             }
             .sensoryFeedback(.alignment, trigger: haptics)
@@ -733,11 +736,15 @@ struct ContentView: View {
                 }
                 enqueueMusicControlWindowSync(forceRefresh: true)
                 startHiddenEdgeHoverPolling()
+                syncOutsideClickMonitor()
             }
             .onChange(of: terminalStickyMode) { _, _ in
                 syncStickyTerminalOutsideClickMonitor()
             }
             .onChange(of: vm.notchState) { _, state in
+                syncOutsideClickMonitor()
+                syncStickyTerminalOutsideClickMonitor()
+
                 if state == .open {
                     suppressMusicControlWindowUpdates()
                     cancelMusicControlWindowSync()
@@ -839,6 +846,7 @@ struct ContentView: View {
             .onDisappear {
                 hoverTask?.cancel()
                 stopHoverClickMonitor()
+                removeOutsideClickMonitor()
                 removeStickyTerminalClickMonitor()
                 stopHiddenEdgeHoverPolling()
                 cancelMusicControlWindowSync()
@@ -1974,6 +1982,74 @@ struct ContentView: View {
             NSEvent.removeMonitor(hoverClickLocalMonitor)
             self.hoverClickLocalMonitor = nil
         }
+    }
+
+    private func syncOutsideClickMonitor() {
+        guard shouldUseOutsideClickMonitor else {
+            removeOutsideClickMonitor()
+            return
+        }
+
+        installOutsideClickMonitor()
+    }
+
+    private var shouldUseOutsideClickMonitor: Bool {
+        vm.notchState == .open && coordinator.currentView != .terminal
+    }
+
+    private func installOutsideClickMonitor() {
+        guard outsideClickMonitor == nil, outsideClickLocalMonitor == nil else { return }
+
+        let handleClick: @Sendable () -> Void = {
+            Task { @MainActor in
+                self.closeForOutsideClickIfNeeded()
+            }
+        }
+
+        outsideClickMonitor = NSEvent.addGlobalMonitorForEvents(matching: [.leftMouseDown]) { _ in
+            handleClick()
+        }
+
+        outsideClickLocalMonitor = NSEvent.addLocalMonitorForEvents(matching: [.leftMouseDown]) { event in
+            handleClick()
+            return event
+        }
+    }
+
+    private func removeOutsideClickMonitor() {
+        if let outsideClickMonitor {
+            NSEvent.removeMonitor(outsideClickMonitor)
+            self.outsideClickMonitor = nil
+        }
+
+        if let outsideClickLocalMonitor {
+            NSEvent.removeMonitor(outsideClickLocalMonitor)
+            self.outsideClickLocalMonitor = nil
+        }
+    }
+
+    private func closeForOutsideClickIfNeeded() {
+        guard vm.notchState == .open else {
+            removeOutsideClickMonitor()
+            return
+        }
+
+        guard coordinator.currentView != .terminal else {
+            removeOutsideClickMonitor()
+            syncStickyTerminalOutsideClickMonitor()
+            return
+        }
+
+        let clickLocation = NSEvent.mouseLocation
+        guard !isPointInsideNotchWindow(clickLocation) else { return }
+        guard !coordinator.firstLaunch, !SharingStateManager.shared.preventNotchClose else { return }
+
+        hoverTask?.cancel()
+        withAnimation(.bouncy.speed(1.2)) {
+            isHovering = false
+            isHoveringClosedMusicWaveformControl = false
+        }
+        vm.close()
     }
 
     /// Installs the global outside-click monitor when Terminal + sticky mode are active (e.g. keyboard-opened terminal).
