@@ -794,7 +794,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "“当前播放”是以前版本中唯一的选项，并适用于所有媒体应用。"
           }
         }
@@ -924,7 +924,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "(%@)"
           }
         }
@@ -1054,7 +1054,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "%.0f 秒"
           }
         }
@@ -1316,7 +1316,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "%@"
           }
         }
@@ -2102,7 +2102,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "%d%%"
           }
         }
@@ -3018,7 +3018,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "%lld%%"
           }
         }
@@ -3416,7 +3416,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "• Bug 修复"
           }
         }
@@ -3689,7 +3689,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "• 提升性能"
           }
         }
@@ -3968,7 +3968,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "• 新功能1"
           }
         }
@@ -6838,7 +6838,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "关于"
           }
         }
@@ -6969,7 +6969,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "首选颜色"
           }
         }
@@ -7236,7 +7236,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "被拒绝访问"
           }
         }
@@ -8556,7 +8556,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "添加"
           }
         }
@@ -9079,7 +9079,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "手动添加"
           }
         }
@@ -9340,7 +9340,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "添加新的可视化器"
           }
         }
@@ -9601,7 +9601,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "其他功能"
           }
         }
@@ -11081,7 +11081,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "AirDrop 服务不可用"
           }
         }
@@ -11211,7 +11211,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "全天"
           }
         }
@@ -11341,7 +11341,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "允许访问"
           }
         }
@@ -11734,7 +11734,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "总是隐藏在全屏"
           }
         }
@@ -11864,7 +11864,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "总是显示标签页"
           }
         }
@@ -12645,7 +12645,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "应用图标"
           }
         }
@@ -12775,7 +12775,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "外观"
           }
         }
@@ -13862,7 +13862,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自动检查更新"
           }
         }
@@ -13992,7 +13992,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自动下载更新"
           }
         }
@@ -14407,7 +14407,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "电池"
           }
         }
@@ -15061,7 +15061,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "电池信息"
           }
         }
@@ -15191,7 +15191,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "电池设置"
           }
         }
@@ -15321,7 +15321,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "电池状态"
           }
         }
@@ -15849,7 +15849,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "使用剪贴板管理器提升你的效率"
           }
         }
@@ -17297,7 +17297,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "日历"
           }
         }
@@ -17428,7 +17428,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "日历访问被拒绝。请在系统设置中启用它。"
           }
         }
@@ -18245,7 +18245,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "取消"
           }
         }
@@ -18636,7 +18636,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "充电中"
           }
         }
@@ -18766,7 +18766,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "暂停充电：桌面模式"
           }
         }
@@ -18896,7 +18896,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "检查更新…"
           }
         }
@@ -19294,7 +19294,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "选择音乐来源"
           }
         }
@@ -20350,7 +20350,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "圆形"
           }
         }
@@ -22693,7 +22693,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "关闭"
           }
         }
@@ -24587,7 +24587,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "即将上线"
           }
         }
@@ -25417,7 +25417,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "继续"
           }
         }
@@ -28096,7 +28096,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自定义高度"
           }
         }
@@ -28226,7 +28226,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自定义音乐实时动画"
           }
         }
@@ -28356,7 +28356,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自定义Notch大小 - %.0f"
           }
         }
@@ -29300,7 +29300,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "自定义可视化器（Lottie）"
           }
         }
@@ -29690,7 +29690,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "在设置中自定义"
           }
         }
@@ -29820,7 +29820,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "默认"
           }
         }
@@ -30603,7 +30603,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "描述"
           }
         }
@@ -31019,7 +31019,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "禁用"
           }
         }
@@ -31149,7 +31149,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已禁用"
           }
         }
@@ -32494,7 +32494,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "下载"
           }
         }
@@ -33037,7 +33037,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "下载"
           }
         }
@@ -33309,7 +33309,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "拖放文件到这里"
           }
         }
@@ -33747,7 +33747,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "轻松复制、存储和管理您最常用的内容。升级后可解锁高级功能，如多项目存储和快速访问！"
           }
         }
@@ -34007,7 +34007,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "编辑布局"
           }
         }
@@ -35011,7 +35011,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "启用彩色谱图"
           }
         }
@@ -35716,7 +35716,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "启用触觉"
           }
         }
@@ -35847,7 +35847,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "启用 HUD 替换"
           }
         }
@@ -36200,7 +36200,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "启用音乐实时动态"
           }
         }
@@ -37488,7 +37488,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "用 HUD 提升您的体验"
           }
         }
@@ -37618,7 +37618,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "享受您的闲暇时光！"
           }
         }
@@ -37878,7 +37878,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "错误"
           }
         }
@@ -38269,7 +38269,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "退出"
           }
         }
@@ -38684,7 +38684,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "扩展"
           }
         }
@@ -39098,7 +39098,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "完成"
           }
         }
@@ -39880,7 +39880,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "通用"
           }
         }
@@ -40010,7 +40010,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "手势控制"
           }
         }
@@ -40140,7 +40140,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "手势灵敏度"
           }
         }
@@ -40270,7 +40270,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "开始使用"
           }
         }
@@ -40660,7 +40660,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "明白了！"
           }
         }
@@ -40920,7 +40920,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "渐变"
           }
         }
@@ -42247,7 +42247,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "仅在“当前播放”全屏时隐藏"
           }
         }
@@ -42377,7 +42377,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "分级"
           }
         }
@@ -42508,7 +42508,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "高"
           }
         }
@@ -43290,7 +43290,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "HUD 样式"
           }
         }
@@ -43420,7 +43420,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "HUD"
           }
         }
@@ -44478,7 +44478,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "进行中"
           }
         }
@@ -44738,7 +44738,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "内嵌"
           }
         }
@@ -45130,7 +45130,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已安装扩展"
           }
         }
@@ -46085,7 +46085,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "稍后再说"
           }
         }
@@ -48874,7 +48874,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Lottie JSON 链接"
           }
         }
@@ -49005,7 +49005,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "低"
           }
         }
@@ -49135,7 +49135,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "低电量模式"
           }
         }
@@ -50199,7 +50199,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "匹配菜单栏高度"
           }
         }
@@ -50329,7 +50329,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "匹配Notch真实大小"
           }
         }
@@ -50721,7 +50721,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "最大容量：%lld%%"
           }
         }
@@ -50851,7 +50851,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "媒体"
           }
         }
@@ -50982,7 +50982,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "横向手势改变媒体"
           }
         }
@@ -51112,7 +51112,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "媒体控制"
           }
         }
@@ -51242,7 +51242,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "媒体非活动超时"
           }
         }
@@ -51765,7 +51765,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "媒体播放实时动态"
           }
         }
@@ -51895,7 +51895,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "媒体来源"
           }
         }
@@ -52026,7 +52026,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "中"
           }
         }
@@ -52287,7 +52287,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "菜单栏图标"
           }
         }
@@ -52418,7 +52418,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "麦克风 %@"
           }
         }
@@ -53639,7 +53639,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "悬停最短时长"
           }
         }
@@ -53900,7 +53900,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "镜子"
           }
         }
@@ -54030,7 +54030,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "镜子大小"
           }
         }
@@ -54852,7 +54852,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "更多"
           }
         }
@@ -55244,7 +55244,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "音乐源"
           }
         }
@@ -55374,7 +55374,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已静音"
           }
         }
@@ -55635,7 +55635,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "名称"
           }
         }
@@ -55895,7 +55895,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "需要重启"
           }
         }
@@ -56285,7 +56285,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "永不隐藏"
           }
         }
@@ -57197,7 +57197,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "没有可用的自定义动画"
           }
         }
@@ -57327,7 +57327,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "没有自定义可视化器"
           }
         }
@@ -57588,7 +57588,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "今天无日程"
           }
         }
@@ -57980,7 +57980,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "未安装扩展"
           }
         }
@@ -59042,7 +59042,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "非Notch显示高度"
           }
         }
@@ -59303,7 +59303,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "不是现在"
           }
         }
@@ -59563,7 +59563,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Notch行为"
           }
         }
@@ -59693,7 +59693,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Notch显示高度"
           }
         }
@@ -59823,7 +59823,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Notch高度"
           }
         }
@@ -60215,7 +60215,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "好的"
           }
         }
@@ -60345,7 +60345,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "一个或多个文件加载失败"
           }
         }
@@ -61571,7 +61571,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开 AI 助手面板，进行文件分析与对话。默认为 Cmd+Shift+A。仅在启用屏幕助手功能时有效。"
+            "value": "打开 AI 助手面板，用于文件分析和对话。默认快捷键为 Cmd+Shift+A。仅在启用屏幕助手功能时可用。"
           }
         }
       }
@@ -61713,7 +61713,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开剪贴板历史记录面板。默认为 Cmd+Shift+V（类似于 PC 上的 Windows+V）。仅在启用剪贴板功能时有效。"
+            "value": "打开剪贴板历史面板。默认快捷键为 Cmd+Shift+V（类似 PC 上的 Windows+V）。仅在启用剪贴板功能时可用。"
           }
         }
       }
@@ -61855,7 +61855,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打开取色器面板进行屏幕颜色捕获。默认为 Cmd+Shift+P。仅在启用取色器功能时有效。"
+            "value": "打开取色器面板，用于屏幕取色。默认快捷键为 Cmd+Shift+P。仅在启用取色器功能时可用。"
           }
         }
       }
@@ -62401,7 +62401,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "面板模式会在浮动窗口中显示取色器。弹出模式会将取色器显示为附加在取色器按钮上的下拉菜单。"
+            "value": "面板模式会在浮动窗口中显示取色器。弹出层模式会把取色器显示为附着在取色器按钮上的下拉面板。"
           }
         }
       }
@@ -62543,7 +62543,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "面板模式会在刘海附近的浮动窗口中显示助手。弹出模式会将助手显示为附加在 AI 按钮上的下拉菜单。"
+            "value": "面板模式会在刘海附近的浮动窗口中显示助手。弹出层模式会把助手显示为附着在 AI 按钮上的下拉面板。"
           }
         }
       }
@@ -63453,7 +63453,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "拾取的颜色"
+            "value": "已选颜色"
           }
         }
       }
@@ -63583,7 +63583,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "拾取状态"
+            "value": "取色状态"
           }
         }
       }
@@ -63713,7 +63713,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从历史记录中固定项目以保存在此处"
+            "value": "从历史记录中固定项目以保存到这里"
           }
         }
       }
@@ -63843,7 +63843,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "固定项目以添加收藏"
+            "value": "固定项目以加入收藏"
           }
         }
       }
@@ -63973,7 +63973,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "固定项目以将它们添加到收藏夹"
+            "value": "固定项目以加入收藏"
           }
         }
       }
@@ -64239,7 +64239,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请在模型设置中为所选的 AI 提供商配置您的 API 密钥。"
+            "value": "请在模型设置中为所选 AI 提供商配置 API Key。"
           }
         }
       }
@@ -64368,7 +64368,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已插入"
           }
         }
@@ -64676,7 +64676,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "弹出模式会将取色器显示为附加在取色器按钮上的下拉菜单。面板模式会在浮动窗口中显示取色器。"
+            "value": "弹出层模式会把取色器显示为附着在取色器按钮上的下拉面板。面板模式会在浮动窗口中显示取色器。"
           }
         }
       }
@@ -64818,7 +64818,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "弹出模式会将助手显示为附加在 AI 按钮上的下拉菜单。面板模式会在刘海附近的浮动窗口中显示助手。"
+            "value": "弹出层模式会把助手显示为附着在 AI 按钮上的下拉面板。面板模式会在刘海附近的浮动窗口中显示助手。"
           }
         }
       }
@@ -65353,7 +65353,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "预设将显示在计时器弹出窗口中，包括配置的名称、持续时间和重音颜色。重新排序以更改显示顺序。"
+            "value": "预设会以配置的名称、时长和强调色显示在计时器弹出层中。重新排序即可更改显示顺序。"
           }
         }
       }
@@ -65484,7 +65484,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "气压"
+            "value": "压力"
           }
         }
       }
@@ -66395,7 +66395,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "进度条样式"
           }
         }
@@ -66916,7 +66916,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "退出"
           }
         }
@@ -67046,7 +67046,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "退出应用"
           }
         }
@@ -68219,7 +68219,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "版本名称"
           }
         }
@@ -68349,7 +68349,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "记住上一个标签页"
           }
         }
@@ -69598,7 +69598,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "重启"
           }
         }
@@ -70512,7 +70512,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "运行中"
           }
         }
@@ -73822,7 +73822,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "选择您想要使用的音乐源。您可以稍后在应用设置中更改此项。"
           }
         }
@@ -73952,7 +73952,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已选择"
           }
         }
@@ -74213,7 +74213,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "所选动画"
           }
         }
@@ -74735,7 +74735,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "设置"
           }
         }
@@ -75019,7 +75019,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "暂存器"
           }
         }
@@ -75149,7 +75149,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "快捷方式"
           }
         }
@@ -75303,7 +75303,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "显示电量"
           }
         }
@@ -75986,7 +75986,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "不活动时显示动画"
           }
         }
@@ -76913,7 +76913,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "在指定显示器上显示"
           }
         }
@@ -77043,7 +77043,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "在所有显示器上显示"
           }
         }
@@ -77349,7 +77349,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "显示随机播放和重复按钮"
           }
         }
@@ -78414,7 +78414,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "滑块颜色"
           }
         }
@@ -78806,7 +78806,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Sneak Peek 在Notch下显示媒体标题和艺术家几秒钟。"
           }
         }
@@ -78936,7 +78936,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "Sneak Peek 样式"
           }
         }
@@ -79197,7 +79197,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "软件更新"
           }
         }
@@ -79457,7 +79457,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "速度"
           }
         }
@@ -79717,7 +79717,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "方形"
           }
         }
@@ -82454,7 +82454,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已停止"
           }
         }
@@ -82585,7 +82585,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "支持我们"
           }
         }
@@ -83238,7 +83238,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "系统功能"
           }
         }
@@ -84696,7 +84696,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "充电时间：%lld 分钟"
           }
         }
@@ -85868,7 +85868,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "切换Notch："
           }
         }
@@ -85998,7 +85998,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "切换 Sneak Peek："
           }
         }
@@ -87213,7 +87213,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "卸载"
           }
         }
@@ -87343,7 +87343,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "解锁高级功能并提升您的体验。现在升级以获取更多自定义功能！"
           }
         }
@@ -87473,7 +87473,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "已取消静音"
           }
         }
@@ -87864,7 +87864,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "升级至 Pro"
           }
         }
@@ -88456,7 +88456,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "使用音乐可视化器谱图"
           }
         }
@@ -89133,7 +89133,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "当 Amazon Music 应用是活动媒体源时使用 macOS 正在播放。播放控制遵循系统正在播放目标。如果 Amazon Music 应用不支持远程拖拽，在时间轴上拖动可能无效。"
+            "value": "当 Amazon Music 应用是当前媒体源时，使用 macOS 的“正在播放”。播放控制会跟随系统“正在播放”目标。如果 Amazon Music 不支持远程跳转，拖动时间轴可能无法工作。"
           }
         }
       }
@@ -89393,7 +89393,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "版本"
           }
         }
@@ -89523,7 +89523,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "版本信息"
           }
         }
@@ -89783,7 +89783,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "在 GitHub 上查看：th-ch/youtube-music"
           }
         }
@@ -90988,7 +90988,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "欢迎"
           }
         }
@@ -91118,7 +91118,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "更新内容"
           }
         }
@@ -92383,7 +92383,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "如果您想进一步调整内容，您可以随时访问设置。"
           }
         }
@@ -92513,7 +92513,7 @@
         },
         "zh-Hans": {
           "stringUnit": {
-            "state": "needs_review",
+            "state": "translated",
             "value": "一切都准备好了！"
           }
         }

@@ -6156,8 +6156,8 @@ private func copyLatestCrashReport() {
 
         guard let latestCrash = crashFiles.sorted(by: >).first else {
             let alert = NSAlert()
-            alert.messageText = "No Crash Reports Found"
-            alert.informativeText = "No crash reports found for DynamicIsland"
+            alert.messageText = "未找到崩溃报告"
+            alert.informativeText = "没有找到 DynamicIsland 的崩溃报告"
             alert.alertStyle = .informational
             alert.runModal()
             return
@@ -6170,14 +6170,14 @@ private func copyLatestCrashReport() {
         NSPasteboard.general.setString(crashContent, forType: .string)
 
         let alert = NSAlert()
-        alert.messageText = "Crash Report Copied"
-        alert.informativeText = "Crash report '\(latestCrash)' has been copied to clipboard"
+        alert.messageText = "崩溃报告已复制"
+        alert.informativeText = "崩溃报告“\(latestCrash)”已复制到剪贴板"
         alert.alertStyle = .informational
         alert.runModal()
     } catch {
         let alert = NSAlert()
-        alert.messageText = "Error"
-        alert.informativeText = "Failed to read crash reports: \(error.localizedDescription)"
+        alert.messageText = "错误"
+        alert.informativeText = "读取崩溃报告失败：\(error.localizedDescription)"
         alert.alertStyle = .warning
         alert.runModal()
     }
@@ -6825,7 +6825,7 @@ struct TimerSettings: View {
 
     private func selectCustomTimerSound() {
         let panel = NSOpenPanel()
-        panel.title = "Select Timer Sound"
+        panel.title = "选择计时器声音"
         panel.allowedContentTypes = [.audio]
         panel.allowsMultipleSelection = false
         panel.canChooseDirectories = false

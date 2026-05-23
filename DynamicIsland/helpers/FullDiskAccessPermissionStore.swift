@@ -121,11 +121,11 @@ final class FullDiskAccessPermissionStore: ObservableObject {
     func requestAccessPrompt() {
 #if os(macOS)
         let alert = NSAlert()
-        alert.messageText = "Full Disk Access Required"
-        alert.informativeText = "Dynamic Island needs Full Disk Access to detect custom Focus indicators and power the Shelf. Click Continue to open Full Disk Access settings, then press the + button and select Dynamic Island (we'll reveal it in Finder for you)."
+        alert.messageText = "需要完全磁盘访问权限"
+        alert.informativeText = "Dynamic Island 需要完全磁盘访问权限来检测自定义专注状态，并支持暂存架功能。点击“继续”打开完全磁盘访问设置，然后点击 + 按钮并选择 Dynamic Island（我们会在访达中帮你定位它）。"
         alert.alertStyle = .informational
-        alert.addButton(withTitle: "Continue")
-        alert.addButton(withTitle: "Cancel")
+        alert.addButton(withTitle: "继续")
+        alert.addButton(withTitle: "取消")
 
         if alert.runModal() == .alertFirstButtonReturn {
             openSystemSettings()

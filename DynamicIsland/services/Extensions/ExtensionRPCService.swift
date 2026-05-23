@@ -463,7 +463,7 @@ final class ExtensionRPCService {
         panel.allowsMultipleSelection = true
         panel.canChooseDirectories = true
         panel.canChooseFiles = true
-        panel.title = "Select files to share"
+        panel.title = "选择要共享的文件"
 
         let response = panel.runModal()
         guard response == .OK, !panel.urls.isEmpty else {

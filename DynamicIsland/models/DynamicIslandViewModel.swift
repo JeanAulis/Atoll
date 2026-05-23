@@ -430,9 +430,9 @@ class DynamicIslandViewModel: NSObject, ObservableObject {
                 NSApp.activate(ignoringOtherApps: true)
 
                 let alert = NSAlert()
-                alert.messageText = "Camera Access Required"
-                alert.informativeText = "Please allow camera access in System Settings."
-                alert.addButton(withTitle: "OK")
+                alert.messageText = "需要摄像头权限"
+                alert.informativeText = "请在系统设置中允许摄像头访问。"
+                alert.addButton(withTitle: "确定")
                 alert.runModal()
 
                 NSApp.setActivationPolicy(.accessory)

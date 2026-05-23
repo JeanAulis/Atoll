@@ -50,7 +50,7 @@ class StatusBarMenu: NSMenu {
         }
         
         // Set up the menu
-        self.addItem(NSMenuItem(title: "Quit", action: #selector(NSApp.terminate(_:)), keyEquivalent: "q"))
+        self.addItem(NSMenuItem(title: "退出", action: #selector(NSApp.terminate(_:)), keyEquivalent: "q"))
         statusItem.menu = self
     }
 

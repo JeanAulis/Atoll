@@ -197,6 +197,7 @@ struct ContentView: View {
     @State private var stickyTerminalClickMonitor: Any?
     @State private var hiddenEdgeHoverPollingTask: Task<Void, Never>?
     @State private var isHoveringClosedMusicWaveformControl: Bool = false
+    @State private var hoverCloseSuppressedUntil: Date = .distantPast
 
     @State private var gestureProgress: CGFloat = .zero
     @State private var skipGestureActiveDirection: MusicManager.SkipDirection?
@@ -253,6 +254,7 @@ struct ContentView: View {
     private let statsAdditionalRowHeight: CGFloat = statsSecondRowContentHeight + statsGridSpacingHeight
     private let musicControlPauseGrace: TimeInterval = 5
     private let musicControlResumeDelay: TimeInterval = 0.24
+    private let hoverOpenResizeGrace: TimeInterval = 0.45
 
     // MARK: - Tab switch direction for smooth transitions
     
@@ -1849,6 +1851,7 @@ struct ContentView: View {
 
     // MARK: - Private Methods
     private func openNotch() {
+        hoverCloseSuppressedUntil = Date().addingTimeInterval(hoverOpenResizeGrace)
         withAnimation(.bouncy.speed(1.2)) {
             vm.open()
         }
@@ -2057,10 +2060,20 @@ struct ContentView: View {
             }
         } else {
             hoverTask = Task {
-                try? await Task.sleep(for: .milliseconds(100))
+                try? await Task.sleep(for: .milliseconds(180))
                 guard !Task.isCancelled else { return }
 
                 await MainActor.run {
+                    let mouseStillInsideHoverEnvelope = self.isMouseInsideCurrentHoverEnvelope()
+                    if mouseStillInsideHoverEnvelope || Date() < self.hoverCloseSuppressedUntil {
+                        if mouseStillInsideHoverEnvelope {
+                            withAnimation(.bouncy.speed(1.2)) {
+                                self.isHovering = true
+                            }
+                        }
+                        return
+                    }
+
                     withAnimation(.bouncy.speed(1.2)) {
                         self.isHovering = false
                     }
@@ -2079,17 +2092,33 @@ struct ContentView: View {
         }
     }
 
-    private func isPointInsideNotchWindow(_ point: CGPoint) -> Bool {
+    private func isMouseInsideCurrentHoverEnvelope(_ location: NSPoint = NSEvent.mouseLocation) -> Bool {
+        if vm.notchState == .open {
+            return isPointInsideNotchWindow(location, padding: 12) || vm.isMouseHovering(position: location)
+        }
+
+        if shouldUseHiddenEdgeHoverPolling {
+            return hiddenHoverActivationContainsMouse(location)
+        }
+
+        return vm.isMouseHovering(position: location)
+    }
+
+    private func isPointInsideNotchWindow(_ point: CGPoint, padding: CGFloat = 0) -> Bool {
+        func contains(_ window: NSWindow) -> Bool {
+            window.frame.insetBy(dx: -padding, dy: -padding).contains(point)
+        }
+
         if let appDelegate = AppDelegate.shared {
             if Defaults[.showOnAllDisplays] {
-                return appDelegate.windows.values.contains(where: { $0.frame.contains(point) })
+                return appDelegate.windows.values.contains(where: contains)
             }
             if let window = appDelegate.window {
-                return window.frame.contains(point)
+                return contains(window)
             }
         }
 
-        return NSApp.windows.contains(where: { $0.frame.contains(point) })
+        return NSApp.windows.contains(where: contains)
     }
     
     // Helper function to check if any popovers are active

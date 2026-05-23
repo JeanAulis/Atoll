@@ -1,0 +1,15 @@
+"CFBundleDisplayName" = "Atoll";
+"NSAppleEventsUsageDescription" = "Atoll 使用 AppleScript 控制 Spotify 和 Apple Music。";
+"NSBluetoothAlwaysUsageDescription" = "Atoll 需要蓝牙权限，以便检测音频设备连接并在 HUD 中显示它们的电池状态。";
+"NSCalendarsFullAccessUsageDescription" = "在刘海中显示日历事件。";
+"NSCalendarsUsageDescription" = "日历模式需要访问日历。";
+"NSCameraUsageDescription" = "镜像模式需要使用摄像头。";
+"NSDesktopFolderUsageDescription" = "Atoll 需要访问桌面，以便保存屏幕截图。";
+"NSDocumentsFolderUsageDescription" = "Atoll 需要访问文稿文件夹，以便保存和读取拖入暂存架的文件。";
+"NSDownloadsFolderUsageDescription" = "Atoll 需要访问下载文件夹，以便读取下载的文件。";
+"NSLocationUsageDescription" = "Atoll 使用你的位置来显示准确的锁屏天气。";
+"NSLocationWhenInUseUsageDescription" = "Atoll 使用你的位置来显示准确的锁屏天气。";
+"NSRemindersUsageDescription" = "Atoll 需要访问提醒事项，以便显示你的提醒。";
+"NSAppleMusicUsageDescription" = "Atoll 使用 Apple Music 获取锁屏壁纸的动态封面。";
+"NSAudioCaptureUsageDescription" = "Atoll 需要音频捕获权限，以显示实时音乐波形可视化效果。";
+"NSScreenCaptureUsageDescription" = "Atoll 需要屏幕录制权限，以便为 AI 助手功能截取屏幕截图。";

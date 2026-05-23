@@ -80,10 +80,10 @@ final class MemoryUsageMonitor {
     private func presentRestartAlert(currentUsage: UInt64) {
         let alert = NSAlert()
         alert.alertStyle = .warning
-        alert.messageText = "DynamicIsland memory usage is high"
-        alert.informativeText = "The app is currently using \(formatMegabytes(currentUsage)) MB, which exceeds the safe limit of \(formatMegabytes(thresholdBytes)) MB. Restart now to free memory?"
-        alert.addButton(withTitle: "Restart Now")
-        alert.addButton(withTitle: "Later")
+        alert.messageText = "DynamicIsland 内存占用偏高"
+        alert.informativeText = "应用当前占用 \(formatMegabytes(currentUsage)) MB，已超过安全限制 \(formatMegabytes(thresholdBytes)) MB。是否立即重启以释放内存？"
+        alert.addButton(withTitle: "立即重启")
+        alert.addButton(withTitle: "稍后")
 
         let response = alert.runModal()
         if response == .alertFirstButtonReturn {

@@ -86,10 +86,10 @@ struct CameraPreviewView: View {
                 NSApp.setActivationPolicy(.regular)
                 NSApp.activate(ignoringOtherApps: true)
                 let alert = NSAlert()
-                alert.messageText = "Camera Access Required"
-                alert.informativeText = "Please allow camera access in System Settings to use the mirror feature."
-                alert.addButton(withTitle: "Open Settings")
-                alert.addButton(withTitle: "Cancel")
+                alert.messageText = "需要摄像头权限"
+                alert.informativeText = "请在系统设置中允许摄像头访问，以使用镜像功能。"
+                alert.addButton(withTitle: "打开设置")
+                alert.addButton(withTitle: "取消")
 
                 if alert.runModal() == .alertFirstButtonReturn {
                     if let settingsURL = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Camera") {
